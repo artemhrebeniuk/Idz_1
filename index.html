@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Snake (Bot)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+    <h1>Snake (Bot)</h1>
+
+    <canvas id="gameCanvas" width="500" height="500"></canvas>
+
+    <div class="panel">
+        <div class="score">
+            Score: <span id="scoreValue">0</span>
+        </div>
+
+        <div class="controls">
+            <button id="startBtn">Start</button>
+            <button id="pauseBtn">Pause</button>
+            <button id="resetBtn">Reset</button>
+        </div>
+
+        <div class="slider">
+            <label for="speedRange">
+                Speed: <span id="speedLabel">8</span> steps/sec
+            </label>
+            <input type="range" id="speedRange" min="3" max="20" value="8">
+        </div>
+
+        <p class="hint">
+            The snake is controlled by a simple pathfinding bot:
+            it tries to reach food and avoid collisions with its body and walls.
+        </p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
